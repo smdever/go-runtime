@@ -36,3 +36,7 @@ npm run dev
 npm run build
 npm start
 ```
+
+## License
+
+Guided Orchestration Ltd distributes go-runtime under the [MIT License](LICENSE).
